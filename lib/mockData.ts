@@ -1,5 +1,5 @@
 
-import { User, Product, MerchantProfile, Order, OrderItem, Role, OrderStatus } from '../types';
+import { User, Product, MerchantProfile, Order, OrderItem, Role, OrderStatus, Review } from '../types';
 
 export const MOCK_USERS: User[] = [
   {
@@ -85,9 +85,9 @@ export const MOCK_PRODUCTS: Product[] = [
     discount: 15,
     category: 'fashion',
     stock: 20,
-    image_url: 'https://images.unsplash.com/photo-1551028919-ac66c5f8b6b9?w=400&q=80',
-    imageUrl: 'https://images.unsplash.com/photo-1551028919-ac66c5f8b6b9?w=400&q=80',
-    images: ['https://images.unsplash.com/photo-1551028919-ac66c5f8b6b9?w=400&q=80'],
+    image_url: 'https://images.unsplash.com/photo-1539533018447-63fcce2678e3?w=400&q=80',
+    imageUrl: 'https://images.unsplash.com/photo-1539533018447-63fcce2678e3?w=400&q=80',
+    images: ['https://images.unsplash.com/photo-1539533018447-63fcce2678e3?w=400&q=80'],
     rating: 4.8,
     reviewCount: 12,
     isActive: true,
@@ -156,6 +156,21 @@ export const MOCK_PRODUCTS: Product[] = [
     isActive: true,
     created_at: new Date().toISOString(),
     is_bestseller: true
+  }
+];
+
+export const MOCK_REVIEWS: Review[] = [
+  {
+    id: 'rev-1',
+    productId: 'p1',
+    product_id: 'p1',
+    userId: 'customer-1',
+    customer_id: 'customer-1',
+    customer_name: 'Ahmed Customer',
+    rating: 5,
+    comment: 'Great product! Highly recommended for winter.',
+    date: new Date().toISOString(),
+    createdAt: Date.now()
   }
 ];
 
